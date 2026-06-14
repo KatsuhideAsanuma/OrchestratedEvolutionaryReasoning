@@ -1,0 +1,2 @@
+# OrchestratedEvolutionaryReasoning
+推論とコーディングにサブスキルを利用した競合的な推論過程を導入する。
