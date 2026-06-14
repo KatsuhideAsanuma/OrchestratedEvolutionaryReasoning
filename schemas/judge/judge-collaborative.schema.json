@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "judge-collaborative",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "role",
+    "subprocess",
+    "round",
+    "continue",
+    "reason",
+    "progress_assessment",
+    "guidance_for_next_round",
+    "stop_criteria_met",
+    "confidence"
+  ],
+  "properties": {
+    "role": {
+      "type": "string",
+      "enum": [
+        "judge"
+      ]
+    },
+    "subprocess": {
+      "type": "string",
+      "enum": [
+        "collaborative"
+      ]
+    },
+    "round": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "continue": {
+      "type": "boolean"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "progress_assessment": {
+      "type": "string"
+    },
+    "guidance_for_next_round": {
+      "type": "string"
+    },
+    "stop_criteria_met": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  }
+}

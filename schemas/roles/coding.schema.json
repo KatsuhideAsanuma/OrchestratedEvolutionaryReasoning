@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "coding",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "role",
+    "summary",
+    "approach",
+    "content",
+    "tests",
+    "assumptions",
+    "limitations",
+    "confidence"
+  ],
+  "properties": {
+    "role": {
+      "type": "string",
+      "enum": [
+        "coding"
+      ]
+    },
+    "summary": {
+      "type": "string"
+    },
+    "approach": {
+      "type": "string"
+    },
+    "content": {
+      "type": "string"
+    },
+    "tests": {
+      "type": "string"
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  }
+}

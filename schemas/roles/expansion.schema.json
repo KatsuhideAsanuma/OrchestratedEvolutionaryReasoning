@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "expansion",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "role",
+    "expansions"
+  ],
+  "properties": {
+    "role": {
+      "type": "string",
+      "enum": [
+        "expansion"
+      ]
+    },
+    "expansions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "parent_ids",
+          "direction",
+          "content",
+          "delta",
+          "confidence"
+        ],
+        "properties": {
+          "parent_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "direction": {
+            "type": "string"
+          },
+          "content": {
+            "type": "string"
+          },
+          "delta": {
+            "type": "string"
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    }
+  }
+}

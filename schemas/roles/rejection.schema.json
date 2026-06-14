@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "rejection",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "role",
+    "kept",
+    "rejected",
+    "diversity_note",
+    "rationale"
+  ],
+  "properties": {
+    "role": {
+      "type": "string",
+      "enum": [
+        "rejection"
+      ]
+    },
+    "kept": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "rejected": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "reason"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "diversity_note": {
+      "type": "string"
+    },
+    "rationale": {
+      "type": "string"
+    }
+  }
+}

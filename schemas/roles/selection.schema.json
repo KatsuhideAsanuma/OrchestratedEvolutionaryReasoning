@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "selection",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "role",
+    "selected_id",
+    "rationale",
+    "runner_up_id",
+    "tradeoffs",
+    "confidence"
+  ],
+  "properties": {
+    "role": {
+      "type": "string",
+      "enum": [
+        "selection"
+      ]
+    },
+    "selected_id": {
+      "type": "string"
+    },
+    "rationale": {
+      "type": "string"
+    },
+    "runner_up_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tradeoffs": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  }
+}
